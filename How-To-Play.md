@@ -1,0 +1,2 @@
+# Checkers
+Use the text boxes to select the first checker. Then, use the same boxes to select the destination. Jump over your opponents to remove their pieces. The goal is to remove all of your enemy's pieces. 
